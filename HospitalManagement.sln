@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37614.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HospitalManagementMVC", "HospitalManagementMVC\HospitalManagementMVC.csproj", "{682C6286-DD28-45AE-BD03-D3AD55359949}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{757ADBBA-4265-42E3-A69B-06D5467E13C1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{682C6286-DD28-45AE-BD03-D3AD55359949}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{682C6286-DD28-45AE-BD03-D3AD55359949}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{682C6286-DD28-45AE-BD03-D3AD55359949}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{682C6286-DD28-45AE-BD03-D3AD55359949}.Release|Any CPU.Build.0 = Release|Any CPU
+		{757ADBBA-4265-42E3-A69B-06D5467E13C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{757ADBBA-4265-42E3-A69B-06D5467E13C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{757ADBBA-4265-42E3-A69B-06D5467E13C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{757ADBBA-4265-42E3-A69B-06D5467E13C1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {48058E5B-3E3D-4B93-862E-75519BB4E9C9}
+	EndGlobalSection
+EndGlobal
